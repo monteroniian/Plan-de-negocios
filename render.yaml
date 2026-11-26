@@ -1,0 +1,6 @@
+services:
+  - type: web
+    name: ian-plan-de-negocios
+    runtime: static
+    staticPublishPath: Plan de negocios
+    pullRequestPreviewsEnabled: false
